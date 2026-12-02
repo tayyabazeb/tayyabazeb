@@ -2,7 +2,7 @@
 
 I'm a Computer Systems Engineer and a Flutter developer with 4 years of experience building mobile apps that real people use every day. I'm the calm, quiet one in the room, but give me a stubborn bug and I'll happily stay with it until it gives up first.
 
-Right now I'm a Lead Application Developer at **Data Verticals**, where I lead a small team of Flutter developers and ship apps across e-commerce, healthcare and on-demand services. I enjoy clean architecture (MVVM is my comfort zone), smooth UIs, and making Flutter talk nicely to Laravel and Firebase backends.
+Right now I'm a Lead Application Developer at **Data Verticals**, where I lead a small team of Flutter developers and ship apps across e-commerce, healthcare and on-demand services. 
 
 Lately I've started contributing to open source, beginning with the Urdu translation for [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy), so more people can use great tools in their own language.
 
